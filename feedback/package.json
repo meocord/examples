@@ -19,7 +19,7 @@
   "dependencies": {
     "discord.js": "^14.28.1",
     "dotenv": "^18.0.10",
-    "meocord": "^4.3.3"
+    "meocord": "^4.3.4"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
